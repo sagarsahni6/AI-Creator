@@ -1,0 +1,7 @@
+langchain>=0.1.0
+langchain-community>=0.0.10
+langgraph>=0.0.21
+openai>=1.10.0 # for compatible NIM API endpoints
+nemoguardrails>=0.7.0
+numpy>=1.26.0
+python-dotenv>=1.0.0
